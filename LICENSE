@@ -10,12 +10,9 @@ permission from the copyright holder. Viewing the repository on GitHub and
 using GitHub's own features to view or fork it, as permitted by the GitHub
 Terms of Service, are allowed.
 
-The source code of the MARRY engine is not included here and is not licensed.
+No part of this repository may be used to train, fine-tune, test or otherwise
+develop artificial intelligence or machine learning systems, or be collected
+into a dataset for that purpose, without prior written permission from the
+copyright holder.
 
-Third-party material
---------------------
-"Project S" is a non-commercial tech demo. Some character and audio assets
-shown in it belong to their respective owners and are used for demonstration
-only. Resident Evil is the property of Capcom. None of these owners is
-affiliated with or endorses this project, and nothing in this license claims
-ownership of, or grants any rights to, their material.
+The source code of the MARRY engine is not included here and is not licensed.
