@@ -13,7 +13,7 @@ renderer.
 
 ![A red eight-string guitar hanging on a worn green wall, lit by a ceiling lamp](images/practice-room.png)
 
-![The same guitar on a black background](images/guitar.png)
+![A close look at the guitar's body, strings and pickups on a black background](images/guitar-close.png)
 
 The engine is closed source, so there is no code in this repository.
 
